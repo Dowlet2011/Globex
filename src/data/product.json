@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Tailored Wool Suit",
+    "brand": "Hugo Boss",
+    "price": 1100,
+    "isDiscount": true,
+    "discountPercentage": 15,
+    "rating": 4.8,
+    "image": "product1"
+  },
+  {
+    "id": 2,
+    "name": "Cashmere Overcoat",
+    "brand": "Ermenegildo Zegna",
+    "price": 1600,
+    "isDiscount": false,
+    "discountPercentage": 0,
+    "rating": 4.9,
+    "image": "product2"
+  },
+  {
+    "id": 3,
+    "name": "Slim Fit Dress Shirt",
+    "brand": "Armani",
+    "price": 280,
+    "isDiscount": true,
+    "discountPercentage": 10,
+    "rating": 4.6,
+    "image": "product3"
+  },
+  {
+    "id": 4,
+    "name": "Double-Breasted Blazer",
+    "brand": "Ralph Lauren",
+    "price": 850,
+    "isDiscount": false,
+    "discountPercentage": 0,
+    "rating": 4.5,
+    "image": "product4"
+  },
+  {
+    "id": 5,
+    "name": "Italian Leather Jacket",
+    "brand": "Versace",
+    "price": 1350,
+    "isDiscount": true,
+    "discountPercentage": 20,
+    "rating": 4.7,
+    "image": "product3"
+  },
+  {
+    "id": 6,
+    "name": "Merino Wool Sweater",
+    "brand": "Burberry",
+    "price": 420,
+    "isDiscount": false,
+    "discountPercentage": 0,
+    "rating": 4.4,
+    "image": "product2"
+  },
+  {
+    "id": 7,
+    "name": "Luxury Polo Shirt",
+    "brand": "Tommy Hilfiger",
+    "price": 190,
+    "isDiscount": true,
+    "discountPercentage": 5,
+    "rating": 4.3,
+    "image": "product1"
+  },
+  {
+    "id": 8,
+    "name": "Classic Chino Trousers",
+    "brand": "Calvin Klein",
+    "price": 230,
+    "isDiscount": false,
+    "discountPercentage": 0,
+    "rating": 4.2,
+    "image": "product2"
+  },
+  {
+    "id": 9,
+    "name": "Wool Blend Trench Coat",
+    "brand": "Dolce & Gabbana",
+    "price": 1450,
+    "isDiscount": true,
+    "discountPercentage": 25,
+    "rating": 4.8,
+    "image": "product3"
+  },
+  {
+    "id": 10,
+    "name": "Formal Leather Belt",
+    "brand": "Prada",
+    "price": 320,
+    "isDiscount": false,
+    "discountPercentage": 0,
+    "rating": 4.1,
+    "image": "product4"
+  }
+]

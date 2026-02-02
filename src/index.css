@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+button:hover {
+  cursor: pointer;
+}
+
+img:hover {
+  cursor: pointer;
+}
+
+@theme {
+  --color-custom-gray-100: #646464;
+  --color-custom-gray-200: #272727;
+}
